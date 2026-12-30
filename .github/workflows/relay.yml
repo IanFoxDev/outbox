@@ -71,7 +71,7 @@ jobs:
           OUTBOX_TEST_KAFKA_BROKERS: 127.0.0.1:9092
           OUTBOX_TEST_MYSQL_URL: mysql://root:root@127.0.0.1:3306/outbox
           OUTBOX_TEST_RABBITMQ_URL: amqp://outbox:outbox@127.0.0.1:5672/
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14.0
           working-directory: relay
